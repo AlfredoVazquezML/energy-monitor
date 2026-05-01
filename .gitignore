@@ -53,3 +53,14 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Build
+build/
+*.o
+*.exe
+
+# Data generada
+data/history/
+
+# IDE - local config
+.vscode/
